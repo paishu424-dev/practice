@@ -14,6 +14,10 @@ class BasePage {
     await locator.fill(value);
   }
 
+    async getText(locator) {
+    await locator.getText();
+  }
+
   async type(locator, value) {
     await locator.type(value);
   }
