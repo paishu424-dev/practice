@@ -1,0 +1,3 @@
+[INFO] 17/7/2026, 10:38:14 pm - Waiting for Username field
+[INFO] 17/7/2026, 10:38:16 pm - Completed Test: Verify Admin can open Add User page
+[SUCCESS] 17/7/2026, 10:38:16 pm - Screenshot captured: C:\Users\JavaScript_Learning\playwright-orangehrm-framework\screenshots\Verify_Admin_can_open_Add_User_page\99_Failure_2026-07-17T17-08-16-029Z.png

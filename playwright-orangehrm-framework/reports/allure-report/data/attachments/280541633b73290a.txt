@@ -1,0 +1,20 @@
+[INFO] 17/7/2026, 6:25:24 pm - Starting Test: TC_001
+[INFO] 17/7/2026, 6:25:30 pm - Waiting for Username field
+[SUCCESS] 17/7/2026, 6:25:31 pm - Screenshot captured: C:\Users\JavaScript_Learning\playwright-orangehrm-framework\screenshots\TC_001_-_Open_Add_User_Page\01_Login_Page_2026-07-17T12-55-30-928Z.png
+[INFO] 17/7/2026, 6:25:31 pm - Entering username: Admin
+[INFO] 17/7/2026, 6:25:31 pm - Entering password
+[SUCCESS] 17/7/2026, 6:25:31 pm - Screenshot captured: C:\Users\JavaScript_Learning\playwright-orangehrm-framework\screenshots\TC_001_-_Open_Add_User_Page\02_Login_Details_Entered_2026-07-17T12-55-31-703Z.png
+[INFO] 17/7/2026, 6:25:31 pm - Clicking Login button
+[SUCCESS] 17/7/2026, 6:25:33 pm - Login action completed
+[INFO] 17/7/2026, 6:25:33 pm - Navigating to Admin page
+[SUCCESS] 17/7/2026, 6:25:36 pm - Screenshot captured: C:\Users\JavaScript_Learning\playwright-orangehrm-framework\screenshots\TC_001_-_Open_Add_User_Page\01_Admin_Page_2026-07-17T12-55-36-038Z.png
+[SUCCESS] 17/7/2026, 6:25:36 pm - Admin page displayed
+[INFO] 17/7/2026, 6:25:36 pm - Opening Add User page
+[SUCCESS] 17/7/2026, 6:25:38 pm - Screenshot captured: C:\Users\JavaScript_Learning\playwright-orangehrm-framework\screenshots\TC_001_-_Open_Add_User_Page\02_Add_User_Page_2026-07-17T12-55-37-864Z.png
+[SUCCESS] 17/7/2026, 6:25:38 pm - Add User page opened
+[INFO] 17/7/2026, 6:25:38 pm - Verifying Add User page is displayed
+[SUCCESS] 17/7/2026, 6:25:38 pm - Screenshot captured: C:\Users\JavaScript_Learning\playwright-orangehrm-framework\screenshots\TC_001_-_Open_Add_User_Page\02_Add_User_Page_2026-07-17T12-55-38-111Z.png
+[SUCCESS] 17/7/2026, 6:25:38 pm - Add User page displayed
+[SUCCESS] 17/7/2026, 6:25:38 pm - Test Passed: TC_001
+[INFO] 17/7/2026, 6:25:38 pm - Completed Test: TC_001 - Open Add User Page
+[SUCCESS] 17/7/2026, 6:25:38 pm - Test Passed: TC_001 - Open Add User Page

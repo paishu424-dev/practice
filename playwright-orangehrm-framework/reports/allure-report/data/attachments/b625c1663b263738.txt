@@ -1,0 +1,14 @@
+[INFO] 17/7/2026, 10:39:11 pm - Starting Test: TC_001
+[INFO] 17/7/2026, 10:39:16 pm - Application launched
+[INFO] 17/7/2026, 10:39:16 pm - Waiting for Username field
+[SUCCESS] 17/7/2026, 10:39:17 pm - Screenshot captured: C:\Users\JavaScript_Learning\playwright-orangehrm-framework\screenshots\TC_001_-_Login_Validation\01_Login_Page_2026-07-17T17-09-16-971Z.png
+[INFO] 17/7/2026, 10:39:17 pm - Entering username: Admin
+[INFO] 17/7/2026, 10:39:17 pm - Entering password
+[SUCCESS] 17/7/2026, 10:39:17 pm - Screenshot captured: C:\Users\JavaScript_Learning\playwright-orangehrm-framework\screenshots\TC_001_-_Login_Validation\02_Login_Details_Entered_2026-07-17T17-09-17-722Z.png
+[INFO] 17/7/2026, 10:39:17 pm - Clicking Login button
+[SUCCESS] 17/7/2026, 10:39:19 pm - Login action completed
+[INFO] 17/7/2026, 10:39:19 pm - Verifying successful login
+[INFO] 17/7/2026, 10:39:19 pm - Verifying Dashboard page is displayed
+[SUCCESS] 17/7/2026, 10:39:20 pm - Screenshot captured: C:\Users\JavaScript_Learning\playwright-orangehrm-framework\screenshots\TC_001_-_Login_Validation\03_Dashboard_Page_2026-07-17T17-09-19-812Z.png
+[SUCCESS] 17/7/2026, 10:39:20 pm - Dashboard page is displayed
+[SUCCESS] 17/7/2026, 10:39:20 pm - Test Passed: TC_001

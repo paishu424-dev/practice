@@ -1,0 +1,23 @@
+[INFO] 17/7/2026, 10:38:01 pm - Starting Test: TC_001
+[INFO] 17/7/2026, 10:38:14 pm - Waiting for Username field
+[SUCCESS] 17/7/2026, 10:38:16 pm - Screenshot captured: C:\Users\JavaScript_Learning\playwright-orangehrm-framework\screenshots\TC_001_-_Search_Existing_User\01_Login_Page_2026-07-17T17-08-15-876Z.png
+[INFO] 17/7/2026, 10:38:16 pm - Entering username: Admin
+[INFO] 17/7/2026, 10:38:16 pm - Entering password
+[SUCCESS] 17/7/2026, 10:38:16 pm - Screenshot captured: C:\Users\JavaScript_Learning\playwright-orangehrm-framework\screenshots\TC_001_-_Search_Existing_User\02_Login_Details_Entered_2026-07-17T17-08-16-528Z.png
+[INFO] 17/7/2026, 10:38:16 pm - Clicking Login button
+[SUCCESS] 17/7/2026, 10:38:18 pm - Login action completed
+[INFO] 17/7/2026, 10:38:18 pm - Verifying Dashboard page is displayed
+[SUCCESS] 17/7/2026, 10:38:20 pm - Screenshot captured: C:\Users\JavaScript_Learning\playwright-orangehrm-framework\screenshots\TC_001_-_Search_Existing_User\03_Dashboard_Page_2026-07-17T17-08-18-930Z.png
+[SUCCESS] 17/7/2026, 10:38:20 pm - Dashboard page is displayed
+[INFO] 17/7/2026, 10:38:20 pm - Navigating to Admin page
+[SUCCESS] 17/7/2026, 10:38:22 pm - Screenshot captured: C:\Users\JavaScript_Learning\playwright-orangehrm-framework\screenshots\TC_001_-_Search_Existing_User\01_Admin_Page_2026-07-17T17-08-22-091Z.png
+[SUCCESS] 17/7/2026, 10:38:22 pm - Admin page displayed
+[INFO] 17/7/2026, 10:38:22 pm - Searching user: Admin
+[SUCCESS] 17/7/2026, 10:38:23 pm - Screenshot captured: C:\Users\JavaScript_Learning\playwright-orangehrm-framework\screenshots\TC_001_-_Search_Existing_User\02_Search_Criteria_2026-07-17T17-08-22-674Z.png
+[SUCCESS] 17/7/2026, 10:38:23 pm - Screenshot captured: C:\Users\JavaScript_Learning\playwright-orangehrm-framework\screenshots\TC_001_-_Search_Existing_User\03_Search_Result_2026-07-17T17-08-23-753Z.png
+[SUCCESS] 17/7/2026, 10:38:23 pm - Search completed for user: Admin
+[INFO] 17/7/2026, 10:38:23 pm - Verifying user 'Admin' exists
+[SUCCESS] 17/7/2026, 10:38:24 pm - User 'Admin' found
+[SUCCESS] 17/7/2026, 10:38:24 pm - Test Passed: TC_001
+[INFO] 17/7/2026, 10:38:24 pm - Completed Test: TC_001 - Search Existing User
+[SUCCESS] 17/7/2026, 10:38:24 pm - Test Passed: TC_001 - Search Existing User

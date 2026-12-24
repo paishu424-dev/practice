@@ -1,0 +1,16 @@
+[INFO] 17/7/2026, 10:40:44 pm - Starting Test: TC_002
+[INFO] 17/7/2026, 10:40:54 pm - Application launched
+[INFO] 17/7/2026, 10:40:54 pm - Waiting for Username field
+[SUCCESS] 17/7/2026, 10:40:57 pm - Screenshot captured: C:\Users\JavaScript_Learning\playwright-orangehrm-framework\screenshots\TC_002_-_Login_Validation\01_Login_Page_2026-07-17T17-10-55-620Z.png
+[INFO] 17/7/2026, 10:40:57 pm - Entering username: Admin
+[INFO] 17/7/2026, 10:40:57 pm - Entering password
+[SUCCESS] 17/7/2026, 10:40:57 pm - Screenshot captured: C:\Users\JavaScript_Learning\playwright-orangehrm-framework\screenshots\TC_002_-_Login_Validation\02_Login_Details_Entered_2026-07-17T17-10-57-223Z.png
+[INFO] 17/7/2026, 10:40:57 pm - Clicking Login button
+[SUCCESS] 17/7/2026, 10:40:57 pm - Login action completed
+[INFO] 17/7/2026, 10:40:57 pm - Verifying invalid login
+[INFO] 17/7/2026, 10:40:58 pm - Verifying Invalid Credentials message
+[SUCCESS] 17/7/2026, 10:40:59 pm - Screenshot captured: C:\Users\JavaScript_Learning\playwright-orangehrm-framework\screenshots\TC_002_-_Login_Validation\03_Invalid_Credentials_2026-07-17T17-10-59-259Z.png
+[SUCCESS] 17/7/2026, 10:40:59 pm - Invalid Credentials message is displayed
+[SUCCESS] 17/7/2026, 10:40:59 pm - Test Passed: TC_002
+[INFO] 17/7/2026, 10:40:59 pm - Completed Test: TC_002 - Login Validation
+[SUCCESS] 17/7/2026, 10:40:59 pm - Test Passed: TC_002 - Login Validation

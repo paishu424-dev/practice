@@ -1,0 +1,3 @@
+[INFO] 17/7/2026, 10:38:31 pm - Waiting for Username field
+[INFO] 17/7/2026, 10:38:32 pm - Completed Test: Verify Assign Leave page opens successfully
+[SUCCESS] 17/7/2026, 10:38:33 pm - Screenshot captured: C:\Users\JavaScript_Learning\playwright-orangehrm-framework\screenshots\Verify_Assign_Leave_page_opens_successfully\99_Failure_2026-07-17T17-08-32-988Z.png

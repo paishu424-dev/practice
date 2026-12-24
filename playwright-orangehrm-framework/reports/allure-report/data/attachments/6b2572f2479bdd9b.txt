@@ -1,0 +1,2 @@
+[INFO] 17/7/2026, 10:39:24 pm - Completed Test: Verify existing Admin user can be searched successfully
+[SUCCESS] 17/7/2026, 10:39:39 pm - Screenshot captured: C:\Users\JavaScript_Learning\playwright-orangehrm-framework\screenshots\Verify_existing_Admin_user_can_be_searched_successfully\99_Failure_2026-07-17T17-09-24-611Z.png

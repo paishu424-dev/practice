@@ -1,0 +1,6 @@
+[ERROR] 17/7/2026, 10:39:39 pm - Test Failed: TC_002 - Apply Leave
+[ERROR] 17/7/2026, 10:39:54 pm - Failed to capture screenshot: page.screenshot: Timeout 15000ms exceeded.
+Call log:
+  - taking page screenshot
+  - waiting for fonts to load...
+

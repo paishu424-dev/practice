@@ -1,0 +1,2 @@
+[INFO] 17/7/2026, 10:38:35 pm - Launching application
+[INFO] 17/7/2026, 10:39:39 pm - Completed Test: TC_002 - Apply Leave

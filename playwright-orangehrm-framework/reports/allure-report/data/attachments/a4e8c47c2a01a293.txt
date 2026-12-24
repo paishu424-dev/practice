@@ -1,0 +1,17 @@
+[INFO] 17/7/2026, 10:39:52 pm - Launching application
+[INFO] 17/7/2026, 10:39:57 pm - Logging into application
+[INFO] 17/7/2026, 10:39:57 pm - Waiting for Username field
+[SUCCESS] 17/7/2026, 10:39:58 pm - Screenshot captured: C:\Users\JavaScript_Learning\playwright-orangehrm-framework\screenshots\TC_001_-_Apply_Leave\01_Login_Page_2026-07-17T17-09-58-296Z.png
+[INFO] 17/7/2026, 10:39:58 pm - Entering username: Admin
+[INFO] 17/7/2026, 10:39:58 pm - Entering password
+[SUCCESS] 17/7/2026, 10:39:59 pm - Screenshot captured: C:\Users\JavaScript_Learning\playwright-orangehrm-framework\screenshots\TC_001_-_Apply_Leave\02_Login_Details_Entered_2026-07-17T17-09-59-024Z.png
+[INFO] 17/7/2026, 10:39:59 pm - Clicking Login button
+[SUCCESS] 17/7/2026, 10:40:00 pm - Login action completed
+[SUCCESS] 17/7/2026, 10:40:00 pm - Login completed
+[INFO] 17/7/2026, 10:40:00 pm - Starting Test: TC_001
+[INFO] 17/7/2026, 10:40:00 pm - Navigating to Leave page
+[SUCCESS] 17/7/2026, 10:40:03 pm - Screenshot captured: C:\Users\JavaScript_Learning\playwright-orangehrm-framework\screenshots\TC_001_-_Apply_Leave\01_Leave_Page_2026-07-17T17-10-02-626Z.png
+[SUCCESS] 17/7/2026, 10:40:03 pm - Leave page opened
+[INFO] 17/7/2026, 10:40:03 pm - Opening Apply Leave page
+[INFO] 17/7/2026, 10:40:18 pm - Completed Test: TC_001 - Apply Leave
+[SUCCESS] 17/7/2026, 10:40:18 pm - Screenshot captured: C:\Users\JavaScript_Learning\playwright-orangehrm-framework\screenshots\TC_001_-_Apply_Leave\99_Failure_2026-07-17T17-10-18-741Z.png

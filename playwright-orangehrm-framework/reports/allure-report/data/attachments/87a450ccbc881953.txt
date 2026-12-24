@@ -1,0 +1,23 @@
+[INFO] 17/7/2026, 10:40:19 pm - Launching application
+[INFO] 17/7/2026, 10:40:23 pm - Logging into application
+[INFO] 17/7/2026, 10:40:23 pm - Waiting for Username field
+[SUCCESS] 17/7/2026, 10:40:25 pm - Screenshot captured: C:\Users\JavaScript_Learning\playwright-orangehrm-framework\screenshots\TC_002_-_Apply_Leave\01_Login_Page_2026-07-17T17-10-24-491Z.png
+[INFO] 17/7/2026, 10:40:25 pm - Entering username: Admin
+[INFO] 17/7/2026, 10:40:25 pm - Entering password
+[SUCCESS] 17/7/2026, 10:40:25 pm - Screenshot captured: C:\Users\JavaScript_Learning\playwright-orangehrm-framework\screenshots\TC_002_-_Apply_Leave\02_Login_Details_Entered_2026-07-17T17-10-25-418Z.png
+[INFO] 17/7/2026, 10:40:25 pm - Clicking Login button
+[SUCCESS] 17/7/2026, 10:40:26 pm - Login action completed
+[SUCCESS] 17/7/2026, 10:40:26 pm - Login completed
+[INFO] 17/7/2026, 10:40:26 pm - Starting Test: TC_002
+[INFO] 17/7/2026, 10:40:26 pm - Navigating to Leave page
+[SUCCESS] 17/7/2026, 10:40:30 pm - Screenshot captured: C:\Users\JavaScript_Learning\playwright-orangehrm-framework\screenshots\TC_002_-_Apply_Leave\01_Leave_Page_2026-07-17T17-10-29-193Z.png
+[SUCCESS] 17/7/2026, 10:40:30 pm - Leave page opened
+[INFO] 17/7/2026, 10:40:30 pm - Opening Apply Leave page
+[SUCCESS] 17/7/2026, 10:40:31 pm - Apply Leave page opened
+[INFO] 17/7/2026, 10:40:31 pm - Verifying Apply Leave page is displayed
+[SUCCESS] 17/7/2026, 10:40:31 pm - Screenshot captured: C:\Users\JavaScript_Learning\playwright-orangehrm-framework\screenshots\TC_002_-_Apply_Leave\02_Apply_Leave_Page_2026-07-17T17-10-31-468Z.png
+[SUCCESS] 17/7/2026, 10:40:31 pm - Apply Leave page is displayed
+[SUCCESS] 17/7/2026, 10:40:31 pm - Apply Leave page verified
+[SUCCESS] 17/7/2026, 10:40:31 pm - Test Passed: TC_002
+[INFO] 17/7/2026, 10:40:31 pm - Completed Test: TC_002 - Apply Leave
+[SUCCESS] 17/7/2026, 10:40:31 pm - Test Passed: TC_002 - Apply Leave

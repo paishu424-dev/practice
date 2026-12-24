@@ -1,0 +1,16 @@
+application:
+  baseURL: https://opensource-demo.orangehrmlive.com/
+credentials:
+  username: Admin
+  password: admin123
+browser:
+  name: chromium
+  headless: false
+timeouts:
+  default: 60000
+  navigation: 60000
+  action: 15000
+reports:
+  screenshots: true
+  videos: true
+  traces: true

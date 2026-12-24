@@ -1,0 +1,38 @@
+{
+  "name": "playwright-orangehrm-framework",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+  "test": "playwright test",
+  "test:headed": "playwright test --headed",
+  "test:chrome": "playwright test --project=chromium",
+  "test:firefox": "playwright test --project=firefox",
+  "test:webkit": "playwright test --project=webkit",
+  "test:login": "playwright test tests/login",
+  "test:admin": "playwright test tests/admin",
+  "test:leave": "playwright test tests/leave",
+  "report": "playwright show-report reports/html-report",
+  "allure:generate": "allure generate reports/allure-results --clean -o reports/allure-report",
+  "allure:open": "allure open reports/allure-report"
+},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@faker-js/faker": "^10.5.0",
+    "csv-parser": "^3.2.1",
+    "exceljs": "^4.4.0",
+    "fs-extra": "^11.3.6",
+    "js-yaml": "^5.2.1",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.61.1",
+    "@types/node": "^26.1.1",
+    "allure-js-commons": "^3.10.2",
+    "allure-playwright": "^3.10.2",
+    "cross-env": "^10.1.0"
+  }
+}
